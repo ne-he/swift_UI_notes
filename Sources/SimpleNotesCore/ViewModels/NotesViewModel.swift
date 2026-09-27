@@ -4,7 +4,7 @@ import Combine
 /// Owns the note collection and every piece of list-shaping state:
 /// search text, category filter and sort order.
 ///
-/// The view model contains **no UI code** — it exposes plain published
+/// The view model contains **no UI code**: it exposes plain published
 /// properties and methods so it can be exercised in isolation by unit tests.
 /// All mutations are funnelled through a single `persist()` call, keeping the
 /// store and the in-memory array in lock-step.
@@ -107,8 +107,8 @@ public final class NotesViewModel: ObservableObject {
         persist()
     }
 
-    /// Deletes the notes at `offsets` **within `displayedNotes`** — i.e. the
-    /// positions the List actually shows — mapping them back to storage by id.
+    /// Deletes the notes at `offsets` **within `displayedNotes`** (i.e. the
+    /// positions the List actually shows), mapping them back to storage by id.
     /// This is what keeps deletion correct while a filter or sort is active.
     public func delete(at offsets: IndexSet) {
         let shown = displayedNotes

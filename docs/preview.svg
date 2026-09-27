@@ -12,7 +12,7 @@
     <clipPath id="s3"><rect x="912" y="52" width="336" height="496" rx="38"/></clipPath>
   </defs>
 
-  <!-- ============ PHONE 1 — SPLASH ============ -->
+  <!-- ============ PHONE 1: SPLASH ============ -->
   <g filter="url(#shadow)">
     <rect x="40" y="40" width="360" height="520" rx="46" fill="#ffffff" stroke="#d1d1d6" stroke-width="1.5"/>
   </g>
@@ -30,7 +30,7 @@
     <text x="72" y="82" font-size="14" font-weight="600" fill="#1c1c1e">9:41</text>
   </g>
 
-  <!-- ============ PHONE 2 — NOTES LIST ============ -->
+  <!-- ============ PHONE 2: NOTES LIST ============ -->
   <g filter="url(#shadow)">
     <rect x="470" y="40" width="360" height="520" rx="46" fill="#ffffff" stroke="#d1d1d6" stroke-width="1.5"/>
   </g>
@@ -93,7 +93,7 @@
     </g>
   </g>
 
-  <!-- ============ PHONE 3 — EDITOR ============ -->
+  <!-- ============ PHONE 3: EDITOR ============ -->
   <g filter="url(#shadow)">
     <rect x="900" y="40" width="360" height="520" rx="46" fill="#ffffff" stroke="#d1d1d6" stroke-width="1.5"/>
   </g>

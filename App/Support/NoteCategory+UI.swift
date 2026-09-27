@@ -4,7 +4,7 @@ import SimpleNotesCore
 /// UI-only extensions for core model types.
 ///
 /// Colour belongs to the presentation layer, so it lives here rather than in
-/// `SimpleNotesCore` — that keeps the core free of any SwiftUI dependency.
+/// `SimpleNotesCore`, which keeps the core free of any SwiftUI dependency.
 extension NoteCategory {
     var color: Color {
         switch self {
